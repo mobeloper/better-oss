@@ -11,3 +11,8 @@ CLAUDE.local.md
 cli/defaults/
 
 site/.next/
+
+# Local ship-gate working files (root only; templates and examples stay tracked)
+/plan.md
+/ship-manifest.md
+/test_evidence.md
