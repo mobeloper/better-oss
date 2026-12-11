@@ -9,3 +9,5 @@ node_modules/
 .ruff_cache/
 CLAUDE.local.md
 cli/defaults/
+
+site/.next/
