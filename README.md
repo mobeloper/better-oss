@@ -23,6 +23,7 @@ and hold every draft to a written rubric before it goes out.<br>
 </p>
 
 <p>
+<a href="https://better-oss.vercel.app"><b>Website</b></a> &nbsp;·&nbsp;
 <a href="#install"><b>Install</b></a> &nbsp;·&nbsp;
 <a href="#five-minute-start"><b>Quick start</b></a> &nbsp;·&nbsp;
 <a href="examples/walkthrough.md"><b>Worked example</b></a> &nbsp;·&nbsp;

@@ -158,6 +158,10 @@ export default function Home() {
           <a href={`${REPO}/blob/main/BRANDING.md`}>BRANDING.md</a>.
         </p>
         <p>
+          This site uses Vercel Web Analytics and Speed Insights, which count
+          page views and measure load speed without cookies.
+        </p>
+        <p>
           better-oss is an independent open-source project. It is not
           affiliated with or endorsed by Anthropic. Claude and Claude Code are
           named only to describe the tool it plugs into.
